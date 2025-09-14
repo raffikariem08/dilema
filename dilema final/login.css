@@ -1,0 +1,245 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Navbar */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid #eee;
+}
+
+header nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+header nav a:hover {
+  color: #0077ff;
+}
+
+.auth {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.auth .daftar {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.auth .daftar:hover {
+  color: #0077ff;
+}
+
+.auth .btn-login {
+  padding: 8px 20px;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.auth .btn-login:hover {
+  background: #333;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 100px 20px 60px;
+}
+
+.hero h1 {
+  font-size: 46px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  color: #666;
+  font-size: 18px;
+}
+
+/* Banner */
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px;
+  border-radius: 20px;
+  background: #ddd2cd;
+  margin: 40px auto;
+  max-width: 1100px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  gap: 30px;
+}
+
+.banner-text {
+  flex: 1;
+  max-width: 500px;
+}
+
+.banner-text h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.banner-text p {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.btn-lihat {
+  display: inline-block;
+  padding: 10px 22px;
+  background: #fff;
+  color: #333;
+  font-size: 15px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+  margin-bottom: 15px;
+}
+
+.btn-lihat:hover {
+  background: #333;
+  color: #fff;
+}
+
+.banner-img img {
+  max-width: 350px;
+  border-radius: 15px;
+}
+
+/* Responsive banner */
+@media (max-width: 768px) {
+  .banner {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+  .banner-img img {
+    max-width: 250px;
+  }
+}
+
+/* Jobs */
+.jobs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  width: 85%;
+  margin: 60px auto;
+}
+
+.job-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.job-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.job-card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.job-card h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.job-card p {
+  color: #666;
+  font-size: 14px;
+}
+
+/* Footer */
+footer {
+  margin-top: 60px;
+  background: #fff;
+  padding: 50px 80px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+
+.footer-left {
+  max-width: 450px;
+}
+
+.footer-left p {
+  font-size: 14px;
+  color: #666;
+  margin: 15px 0 20px;
+}
+
+.sosmed a img {
+  width: 22px;
+  margin-right: 12px;
+}
+
+.footer-right {
+  display: flex;
+  gap: 80px;
+}
+
+.footer-right h4 {
+  margin-bottom: 12px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.footer-right p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.sosmed a {
+  display: inline-block;
+  margin-right: 15px;
+  font-size: 22px;
+  color: #333;
+  transition: color 0.3s;
+}
+
+.sosmed a:hover {
+  color: #0077ff;
+}
